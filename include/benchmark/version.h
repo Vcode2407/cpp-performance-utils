@@ -21,7 +21,7 @@ produsers/consummers pattern.
 This document contains CppBenchmark API references.
 
 Library description, features, requirements and usage examples can be  find  on
-GitHub: https://github.com/chronoxor/CppBenchmark
+GitHub: https://github.com/Vcode2407/cpp-performance-utils
 
 */
 
